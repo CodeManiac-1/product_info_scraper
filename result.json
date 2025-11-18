@@ -1,0 +1,53 @@
+[
+    {
+        "name": "Category",
+        "url": "https://www.renesas.com/en/category",
+        "sub_topics": [
+            {
+                "name": "Sub-category",
+                "url": "https://www.renesas.com/en/sub-category",
+                "sub_topics": [
+                    {
+                        "name": "Product 1",
+                        "url": "https://www.renesas.com/en/products/product-1",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Category",
+                            "Sub-category",
+                            "Product 1"
+                        ]
+                    },
+                    {
+                        "name": "Sub-sub category",
+                        "url": "https://www.renesas.com/en/sub-sub-category",
+                        "sub_topics": [
+                            {
+                                "name": "Product 2",
+                                "url": "https://www.renesas.com/en/products/product-2",
+                                "sub_topics": [],
+                                "breadcrumbs": [
+                                    "Category",
+                                    "Sub-category",
+                                    "Sub-sub category",
+                                    "Product 2"
+                                ]
+                            }
+                        ],
+                        "breadcrumbs": [
+                            "Category",
+                            "Sub-category",
+                            "Sub-sub category"
+                        ]
+                    }
+                ],
+                "breadcrumbs": [
+                    "Category",
+                    "Sub-category"
+                ]
+            }
+        ],
+        "breadcrumbs": [
+            "Category"
+        ]
+    }
+]

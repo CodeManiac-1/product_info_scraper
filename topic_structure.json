@@ -1,0 +1,581 @@
+[
+    {
+        "name": "Thyristors",
+        "url": "",
+        "sub_topics": [
+            {
+                "name": "Phase Control Discrete",
+                "url": "https://www.vishay.com/en/product/97221/",
+                "sub_topics": [
+                    {
+                        "name": "VS-100TPS12L-M3",
+                        "url": "https://www.vishay.com/en/product/97221/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-100TPS12L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-100TPS12LHM3",
+                        "url": "https://www.vishay.com/en/product/97247/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-100TPS12LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-10RIA Series",
+                        "url": "https://www.vishay.com/en/product/93689/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-10RIA Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-10TTS08-M3",
+                        "url": "https://www.vishay.com/en/product/96285/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-10TTS08-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-10TTS08S-M3 Series",
+                        "url": "https://www.vishay.com/en/product/96410/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-10TTS08S-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-110RKI...PbF, VS-111RKI...PbF Series",
+                        "url": "https://www.vishay.com/en/product/94379/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-110RKI...PbF, VS-111RKI...PbF Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-12TTS08-M3",
+                        "url": "https://www.vishay.com/en/product/96286/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-12TTS08-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-12TTS08HM3",
+                        "url": "https://www.vishay.com/en/product/96538/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-12TTS08HM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-12TTS08S-M3 Series",
+                        "url": "https://www.vishay.com/en/product/96411/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-12TTS08S-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-12TTS08SLHM3",
+                        "url": "https://www.vishay.com/en/product/96121/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-12TTS08SLHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-16RIA Series",
+                        "url": "https://www.vishay.com/en/product/93695/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-16RIA Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-16TTS08-M3, VS-16TTS12-M3",
+                        "url": "https://www.vishay.com/en/product/96287/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-16TTS08-M3, VS-16TTS12-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-16TTS08FP-M3, VS-16TTS12FP-M3",
+                        "url": "https://www.vishay.com/en/product/96299/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-16TTS08FP-M3, VS-16TTS12FP-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-16TTS08S-M3, VS-16TTS12S-M3 Series",
+                        "url": "https://www.vishay.com/en/product/96412/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-16TTS08S-M3, VS-16TTS12S-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-16TTS16S-M3 Series",
+                        "url": "https://www.vishay.com/en/product/96413/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-16TTS16S-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-180RKI...PbF, VS-181RKI...PbF Series",
+                        "url": "https://www.vishay.com/en/product/94382/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-180RKI...PbF, VS-181RKI...PbF Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-22RIA Series",
+                        "url": "https://www.vishay.com/en/product/93700/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-22RIA Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-25RIA Series",
+                        "url": "https://www.vishay.com/en/product/93701/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25RIA Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS08-M3, VS-25TTS12-M3",
+                        "url": "https://www.vishay.com/en/product/96288/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS08-M3, VS-25TTS12-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS08FP-M3, VS-25TTS12FP-M3",
+                        "url": "https://www.vishay.com/en/product/96300/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS08FP-M3, VS-25TTS12FP-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS08S-M3, VS-25TTS12S-M3 Series",
+                        "url": "https://www.vishay.com/en/product/96414/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS08S-M3, VS-25TTS12S-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS12HM3",
+                        "url": "https://www.vishay.com/en/product/96530/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS12HM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS12S2L-M3",
+                        "url": "https://www.vishay.com/en/product/96981/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS12S2L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS12S2LHM3",
+                        "url": "https://www.vishay.com/en/product/96840/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS12S2LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS12SLHM3",
+                        "url": "https://www.vishay.com/en/product/96123/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS12SLHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS16S-M3 Series",
+                        "url": "https://www.vishay.com/en/product/96415/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS16S-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS16S2L-M3",
+                        "url": "https://www.vishay.com/en/product/96980/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS16S2L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS16S2LHM3",
+                        "url": "https://www.vishay.com/en/product/96891/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS16S2LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-25TTS16SLHM3",
+                        "url": "https://www.vishay.com/en/product/96488/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-25TTS16SLHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-2N681, VS-2N5205 Series",
+                        "url": "https://www.vishay.com/en/product/93706/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-2N681, VS-2N5205 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-30TPS..-M3 Series",
+                        "url": "https://www.vishay.com/en/product/94386/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-30TPS..-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-30TPS12L-M3",
+                        "url": "https://www.vishay.com/en/product/95991/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-30TPS12L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-30TPS12LHM3",
+                        "url": "https://www.vishay.com/en/product/96126/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-30TPS12LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-30TPS16-M3",
+                        "url": "https://www.vishay.com/en/product/94387/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-30TPS16-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-30TPS16L-M3",
+                        "url": "https://www.vishay.com/en/product/95992/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-30TPS16L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-30TPS16LHM3",
+                        "url": "https://www.vishay.com/en/product/96491/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-30TPS16LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TPS...-M3 Series",
+                        "url": "https://www.vishay.com/en/product/94388/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TPS...-M3 Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TPS12ALHM3",
+                        "url": "https://www.vishay.com/en/product/96604/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TPS12ALHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TPS12L-M3, VS-40TPS12AL-M3",
+                        "url": "https://www.vishay.com/en/product/95993/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TPS12L-M3, VS-40TPS12AL-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TPS12LHM3",
+                        "url": "https://www.vishay.com/en/product/95925/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TPS12LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TPS16-M3",
+                        "url": "https://www.vishay.com/en/product/94389/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TPS16-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TPS16L-M3",
+                        "url": "https://www.vishay.com/en/product/95994/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TPS16L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TPS16LHM3",
+                        "url": "https://www.vishay.com/en/product/96134/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TPS16LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TTS12-M3",
+                        "url": "https://www.vishay.com/en/product/96289/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TTS12-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-40TTS12HM3",
+                        "url": "https://www.vishay.com/en/product/96127/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-40TTS12HM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-50RIA Series",
+                        "url": "https://www.vishay.com/en/product/93711/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-50RIA Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-50TPS12AL-M3",
+                        "url": "https://www.vishay.com/en/product/96593/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-50TPS12AL-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-50TPS12L-M3",
+                        "url": "https://www.vishay.com/en/product/95867/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-50TPS12L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-50TPS12LHM3",
+                        "url": "https://www.vishay.com/en/product/96108/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-50TPS12LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-70TPS12-M3, VS-70TPS16-M3 High Voltage Series",
+                        "url": "https://www.vishay.com/en/product/97191/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-70TPS12-M3, VS-70TPS16-M3 High Voltage Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-80RIA...PbF, VS-81RIA...PbF, VS-82RIA...PbF Series",
+                        "url": "https://www.vishay.com/en/product/94392/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-80RIA...PbF, VS-81RIA...PbF, VS-82RIA...PbF Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-80TPS12L-M3",
+                        "url": "https://www.vishay.com/en/product/97152/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-80TPS12L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-80TPS12LHM3",
+                        "url": "https://www.vishay.com/en/product/97343/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-80TPS12LHM3"
+                        ]
+                    },
+                    {
+                        "name": "VS-80TPS16L-M3",
+                        "url": "https://www.vishay.com/en/product/96072/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-80TPS16L-M3"
+                        ]
+                    },
+                    {
+                        "name": "VS-ST280CH Series",
+                        "url": "https://www.vishay.com/en/product/94401/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-ST280CH Series"
+                        ]
+                    },
+                    {
+                        "name": "VS-ST380CH Series",
+                        "url": "https://www.vishay.com/en/product/94411/",
+                        "sub_topics": [],
+                        "breadcrumbs": [
+                            "Thyristors",
+                            "Phase Control Discrete",
+                            "VS-ST380CH Series"
+                        ]
+                    }
+                ],
+                "breadcrumbs": [
+                    "Thyristors",
+                    "Phase Control Discrete"
+                ]
+            }
+        ],
+        "breadcrumbs": [
+            "Thyristors"
+        ]
+    }
+]
